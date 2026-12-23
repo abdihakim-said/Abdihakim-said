@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Abdihakim Said, Senior Platform, SRE and Cloud FinOps Engineer">
+  <title>Abdihakim Said, Senior Platform, SRE and Cloud FinOps Engineer</title>
+  <style>
+    .driftA { animation: driftA 16s ease-in-out infinite alternate; }
+    .driftB { animation: driftB 20s ease-in-out infinite alternate; }
+    .amb { animation: amb 12s ease-in-out infinite alternate; }
+    .flow { stroke-dasharray: 6 26; animation: flow 5s linear infinite; }
+    .flow2 { stroke-dasharray: 4 34; animation: flow 7s linear infinite reverse; }
+    .tw { animation: tw 4s ease-in-out infinite; }
+    .t2 { animation-delay: 1.3s; } .t3 { animation-delay: 2.4s; }
+    .node { transform-box: fill-box; transform-origin: center; animation: pulse 3.2s ease-in-out infinite; }
+    .n2 { animation-delay: 0.8s; } .n3 { animation-delay: 1.6s; }
+    @keyframes driftA { from { transform: translate(-26px, 6px); } to { transform: translate(26px, -8px); } }
+    @keyframes driftB { from { transform: translate(22px, -6px); } to { transform: translate(-22px, 8px); } }
+    @keyframes amb { from { opacity: 0.75; } to { opacity: 1; } }
+    @keyframes flow { to { stroke-dashoffset: -320; } }
+    @keyframes tw { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.95; } }
+    @keyframes pulse { 0%, 100% { opacity: 0.55; transform: scale(1); } 50% { opacity: 1; transform: scale(1.25); } }
+    @media (prefers-reduced-motion: reduce) {
+      .driftA, .driftB, .amb, .flow, .flow2, .tw, .node { animation: none; }
+      .pkt { display: none; }
+    }
+  </style>
+  <defs>
+    <radialGradient id="base" cx="0.25" cy="0.4" r="1">
+      <stop offset="0" stop-color="#0B1B45"/>
+      <stop offset="0.55" stop-color="#060E2A"/>
+      <stop offset="1" stop-color="#02040F"/>
+    </radialGradient>
+    <radialGradient id="amb1" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#2563EB" stop-opacity="0.45"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></radialGradient>
+    <radialGradient id="amb2" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#7C3AED" stop-opacity="0.40"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+    <radialGradient id="amb3" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#06B6D4" stop-opacity="0.32"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/></radialGradient>
+    <linearGradient id="r1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#22D3EE" stop-opacity="0.55"/>
+      <stop offset="0.6" stop-color="#3B82F6" stop-opacity="0.7"/>
+      <stop offset="0.85" stop-color="#A78BFA" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="r2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6366F1" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#818CF8" stop-opacity="0.45"/>
+      <stop offset="0.7" stop-color="#22D3EE" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#60A5FA" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E0F7FF" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#CFFAFE" stop-opacity="0.95"/>
+      <stop offset="0.7" stop-color="#93C5FD" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#DDD6FE" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="edge2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.4" stop-color="#A5B4FC" stop-opacity="0.8"/>
+      <stop offset="0.75" stop-color="#67E8F9" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#67E8F9" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="amp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A5F3FC"/><stop offset="1" stop-color="#60A5FA"/></linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#03071A" stop-opacity="0.72"/>
+      <stop offset="0.55" stop-color="#03071A" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#03071A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.14"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.04"/></linearGradient>
+    <filter id="b16" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="16"/></filter>
+    <filter id="b7" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="7"/></filter>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="card"><rect width="1200" height="300" rx="16"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="url(#base)"/>
+    <g class="amb">
+      <ellipse cx="140" cy="250" rx="400" ry="200" fill="url(#amb1)"/>
+      <ellipse cx="1050" cy="60" rx="380" ry="200" fill="url(#amb2)"/>
+      <ellipse cx="680" cy="320" rx="440" ry="170" fill="url(#amb3)"/>
+    </g>
+
+    <!-- aurora ribbon A -->
+    <g class="driftA">
+      <g filter="url(#b16)" opacity="0.9">
+        <path d="M-80 250 C 160 90, 330 320, 600 190 S 980 -10, 1280 110 L1280 190 C 980 70, 880 270, 600 260 S 160 170, -80 300 Z" fill="url(#r1)"/>
+      </g>
+      <g filter="url(#b7)">
+        <path d="M-80 226 C 190 84, 350 286, 630 172 S 990 14, 1280 126 L1280 160 C 990 52, 880 224, 630 210 S 190 126, -80 258 Z" fill="url(#r1)"/>
+      </g>
+      <g fill="none" stroke-linecap="round">
+        <path id="pA" d="M-60 240 C 180 96, 340 300, 610 186 S 970 4, 1260 120" stroke="url(#edge)" stroke-width="2" filter="url(#glow)"/>
+        <path d="M-60 254 C 180 112, 340 312, 610 200 S 970 20, 1260 136" stroke="#60A5FA" stroke-width="1" opacity="0.5"/>
+        <path d="M-60 226 C 180 80, 340 288, 610 170 S 970 -14, 1260 104" stroke="#A5F3FC" stroke-width="1" opacity="0.5"/>
+        <path class="flow" d="M-60 240 C 180 96, 340 300, 610 186 S 970 4, 1260 120" stroke="#E0FBFF" stroke-width="2.2" stroke-linecap="round" opacity="0.85"/>
+      </g>
+    </g>
+
+    <!-- aurora ribbon B, crossing -->
+    <g class="driftB">
+      <g filter="url(#b16)" opacity="0.8">
+        <path d="M-80 40 C 220 200, 430 -50, 700 110 S 1020 320, 1280 190 L1280 244 C 1020 350, 920 160, 700 162 S 220 250, -80 92 Z" fill="url(#r2)"/>
+      </g>
+      <g fill="none" stroke-linecap="round">
+        <path id="pB" d="M-60 62 C 230 206, 440 -24, 700 128 S 1010 316, 1260 206" stroke="url(#edge2)" stroke-width="1.6" filter="url(#glow)"/>
+        <path d="M-60 76 C 230 218, 440 -10, 700 142 S 1010 328, 1260 220" stroke="#C4B5FD" stroke-width="1" opacity="0.5"/>
+        <path class="flow2" d="M-60 62 C 230 206, 440 -24, 700 128 S 1010 316, 1260 206" stroke="#DDD6FE" stroke-width="1.8" opacity="0.8"/>
+      </g>
+    </g>
+
+    <!-- light packets travelling along the streams -->
+    <g class="pkt" filter="url(#glow)">
+      <circle r="3.2" fill="#F0FDFF">
+        <animateMotion dur="9s" repeatCount="indefinite" path="M-60 240 C 180 96, 340 300, 610 186 S 970 4, 1260 120"/>
+      </circle>
+      <circle r="2.6" fill="#EDE9FE">
+        <animateMotion dur="12s" begin="-5s" repeatCount="indefinite" path="M-60 62 C 230 206, 440 -24, 700 128 S 1010 316, 1260 206"/>
+      </circle>
+      <circle r="2.2" fill="#E0FBFF" opacity="0.9">
+        <animateMotion dur="11s" begin="-3s" repeatCount="indefinite" path="M-60 254 C 180 112, 340 312, 610 200 S 970 20, 1260 136"/>
+      </circle>
+    </g>
+
+    <!-- stars -->
+    <g fill="#E0F2FE">
+      <circle class="tw" cx="118" cy="52" r="1.2"/>
+      <circle class="tw t2" cx="402" cy="34" r="1"/>
+      <circle class="tw t3" cx="760" cy="262" r="1.1"/>
+      <circle class="tw t2" cx="1130" cy="250" r="1"/>
+      <circle class="tw" cx="560" cy="40" r="0.9" opacity="0.6"/>
+      <circle class="tw t3" cx="980" cy="40" r="1" />
+    </g>
+
+    <!-- small cloud to Kubernetes flow, right side -->
+    <g transform="translate(0,0)" opacity="0.95">
+      <g stroke="#67E8F9" stroke-opacity="0.55" stroke-width="1.4" fill="none">
+        <path d="M1046 78 C 1080 78, 1080 150, 1112 150"/>
+        <path d="M1046 150 L1112 150"/>
+        <path d="M1046 222 C 1080 222, 1080 150, 1112 150"/>
+        <path d="M1046 78 C 1076 78, 1080 78, 1112 78" opacity="0"/>
+      </g>
+      <g class="pkt">
+        <circle r="2.4" fill="#E0FBFF" filter="url(#glow)"><animateMotion dur="3.6s" repeatCount="indefinite" path="M1046 78 C 1080 78, 1080 150, 1112 150"/></circle>
+        <circle r="2.4" fill="#E0FBFF" filter="url(#glow)"><animateMotion dur="3.6s" begin="-1.8s" repeatCount="indefinite" path="M1046 222 C 1080 222, 1080 150, 1112 150"/></circle>
+      </g>
+      <g>
+        <circle class="node" cx="1030" cy="78" r="17" fill="#0B1B45" stroke="#67E8F9" stroke-width="1.4"/>
+        <path d="M1022 82 a5 5 0 0 1 1 -9.6 a7 7 0 0 1 13 -1 a4.6 4.6 0 0 1 1 10.6 z" fill="none" stroke="#CFFAFE" stroke-width="1.5" stroke-linejoin="round"/>
+        <circle class="node n2" cx="1030" cy="150" r="17" fill="#0B1B45" stroke="#67E8F9" stroke-width="1.4"/>
+        <path d="M1022 154 a5 5 0 0 1 1 -9.6 a7 7 0 0 1 13 -1 a4.6 4.6 0 0 1 1 10.6 z" fill="none" stroke="#CFFAFE" stroke-width="1.5" stroke-linejoin="round"/>
+        <circle class="node n3" cx="1030" cy="222" r="17" fill="#0B1B45" stroke="#67E8F9" stroke-width="1.4"/>
+        <path d="M1022 226 a5 5 0 0 1 1 -9.6 a7 7 0 0 1 13 -1 a4.6 4.6 0 0 1 1 10.6 z" fill="none" stroke="#CFFAFE" stroke-width="1.5" stroke-linejoin="round"/>
+        <g class="node n2">
+          <circle cx="1130" cy="150" r="20" fill="#0B1B45" stroke="#A5B4FC" stroke-width="1.5"/>
+          <path d="M1130 139 l9.5 5.5 v11 l-9.5 5.5 l-9.5 -5.5 v-11 z" fill="none" stroke="#E0E7FF" stroke-width="1.5" stroke-linejoin="round"/>
+          <circle cx="1130" cy="150" r="3" fill="#E0E7FF"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- soft shade so the text stays readable over the streams -->
+    <rect width="960" height="300" fill="url(#shade)"/>
+
+    <!-- text -->
+    <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+      <g>
+        <line x1="64" y1="62" x2="98" y2="62" stroke="#67E8F9" stroke-width="1.6"/>
+        <text x="108" y="67" font-size="13" font-weight="600" letter-spacing="3.2" fill="#9BE7FF">PLATFORM ENGINEERING  ·  SRE  ·  FINOPS</text>
+      </g>
+      <text x="62" y="118" font-size="42" font-weight="700" fill="#FFFFFF">Abdihakim Said</text>
+      <text x="64" y="156" font-size="23" font-weight="500" fill="#D6ECFA">Senior Platform, SRE <tspan fill="url(#amp)" font-weight="600">&amp;</tspan> Cloud FinOps Engineer</text>
+      <text x="64" y="186" font-size="15.5" fill="#A9C8E6">Kubernetes (CKA)  ·  AWS  ·  Azure  ·  Terraform  ·  London</text>
+      <g font-size="14" font-weight="600" fill="#F2FBFF">
+        <g>
+          <rect x="64" y="212" width="164" height="34" rx="17" fill="url(#pill)" stroke="#A5F3FC" stroke-opacity="0.45"/>
+          <circle cx="84" cy="229" r="3.4" fill="#67E8F9" filter="url(#glow)"/>
+          <text x="96" y="234">63% AWS cost cut</text>
+        </g>
+        <g>
+          <rect x="240" y="212" width="146" height="34" rx="17" fill="url(#pill)" stroke="#A5F3FC" stroke-opacity="0.45"/>
+          <circle cx="260" cy="229" r="3.4" fill="#67E8F9" filter="url(#glow)"/>
+          <text x="272" y="234">99.95% uptime</text>
+        </g>
+        <g>
+          <rect x="398" y="212" width="206" height="34" rx="17" fill="url(#pill)" stroke="#A5F3FC" stroke-opacity="0.45"/>
+          <circle cx="418" cy="229" r="3.4" fill="#67E8F9" filter="url(#glow)"/>
+          <text x="430" y="234">Human-approved FinOps</text>
+        </g>
+      </g>
+    </g>
+    <rect x="0.5" y="0.5" width="1199" height="299" rx="16" fill="none" stroke="#A5F3FC" stroke-opacity="0.14"/>
+  </g>
+</svg>
