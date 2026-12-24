@@ -36,8 +36,8 @@ Each repo has an architecture diagram, design decisions (ADRs), a security model
 <summary>More builds</summary>
 
 - [trunk-based-cicd-reference](https://github.com/abdihakim-said/trunk-based-cicd-reference): protected trunk, feature flags, one SHA-tagged image promoted dev → staging → prod behind an approval gate. Reference build.
-- [cloudmart-enterprise-iam-automation](https://github.com/abdihakim-said/cloudmart-enterprise-iam-automation): Amazon Bedrock drafts least-privilege IAM policies; permission boundaries cap what any policy can grant. Prototype, published in anonymised form.
-- [healthhub-enterprise-platform](https://github.com/abdihakim-said/healthhub-enterprise-platform): serverless multi-cloud AI on AWS Lambda with Cognito and Terraform. Lab with sample data only.
+- [cloudmart-enterprise-iam-automation](https://github.com/abdihakim-said/cloudmart-enterprise-iam-automation): Amazon Bedrock drafts least-privilege IAM policies; permission boundaries cap what any policy can grant. Anonymised rebuild of client work.
+- [healthhub-enterprise-platform](https://github.com/abdihakim-said/healthhub-enterprise-platform): serverless multi-cloud AI on AWS Lambda with Cognito and Terraform. Anonymised rebuild of client work, sample data only.
 
 </details>
 
