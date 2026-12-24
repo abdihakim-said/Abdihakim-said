@@ -1,60 +1,53 @@
 <p align="center">
-  <img src="assets/aurora-header.svg" alt="Abdihakim Said, Senior Platform, SRE and Cloud FinOps Engineer" width="100%">
+  <img src="assets/aurora-header.svg" alt="Abdihakim Said, Platform and SRE Engineer building cost-safe, human-approved AI infrastructure" width="100%">
 </p>
 
-I like systems that stay up, and bills that don't surprise anyone.
+**Platform / SRE engineer building cost-safe, human-approved AI infrastructure.**
 
-I'm a platform, DevOps and SRE engineer in London, with 6 years in production infrastructure. Since August 2022 I've been a Site Reliability Engineer at Luul Solutions. I built an SLO framework with automated monitoring across 15+ services. I also run on-call, write runbooks and run blameless postmortems.
+London. Six years in production infrastructure on AWS, Azure and Kubernetes (CKA). Open to **permanent or contract roles** as a Platform Engineer, SRE, DevOps or Cloud Engineer.
 
-Before that, at Moorfields Private Eye Hospital, I cut AWS costs by 63%. Most of it came from right-sizing, scheduling and cleaning up what nobody used. Patient-facing systems held 99.95% uptime while I did it.
+[CV](https://abdihakim-said.github.io/cv.html) · [Portfolio](https://abdihakim-said.github.io) · [HumanLayer AI](https://humanlayer.uk) · [LinkedIn](https://www.linkedin.com/in/said-devops/)
 
-Day to day I work with Kubernetes, AWS, Azure, Terraform, GitOps and CI/CD. I care about the boring parts: clear alerts, safe rollbacks, and changes someone can review before they reach production.
+## Results from real jobs
 
-## Open source
+| Where | What changed |
+|---|---|
+| Moorfields Private Eye Hospital | Cut AWS costs by **63%** (right-sizing, scheduling, removing what nobody used) while patient-facing systems held **99.95%** uptime. |
+| Luul Solutions (SRE, since 2022) | Built an SLO framework with automated alerting across **15+ services**; run on-call, runbooks and blameless postmortems on it. |
 
-**[aws-finops-platform](https://github.com/abdihakim-said/aws-finops-platform)**
-Finds waste on AWS, Azure and Google Cloud and writes a plan. Nothing changes until a named person approves it. Before anything runs, apply re-checks each resource live.
+## How I build
 
-**[llm-guardrails-gateway](https://github.com/abdihakim-said/llm-guardrails-gateway)**
-Puts per-team budgets, cost per call, redaction, tool allow-lists, human approval and a tamper-evident audit log around LLM calls.
+The model, the script or the pipeline can propose a change. Deterministic code and a named person decide whether it happens. The projects below follow that rule: plans before applies, approvals bound to exact arguments, budgets enforced before the call, and an audit trail you can verify.
 
-## Platform builds
+## Pinned projects
 
-**[robot-shop-azure-platform](https://github.com/abdihakim-said/robot-shop-azure-platform)**
-GitOps and DevSecOps on Azure AKS. Public rebuild of platform work I did at Luul Solutions. Layered Terraform, Argo CD, Key Vault secrets through the CSI driver, a Trivy gate with SBOMs, and SLO alerting.
+| Project | What it shows | Stack |
+|---|---|---|
+| [aws-finops-platform](https://github.com/abdihakim-said/aws-finops-platform) | Finds cloud waste and writes a plan; nothing changes until a named person approves that exact plan, and every action is re-checked live first. | Python · Terraform · Lambda · AWS / Azure / GCP |
+| [llm-guardrails-gateway](https://github.com/abdihakim-said/llm-guardrails-gateway) | Per-team LLM budgets (reserve, then settle), cost per call, PII redaction, deny-by-default tool allow-lists, human approval and a hash-chained audit log. | Python · Claude · OpenTelemetry |
+| [uk-banking-agent-platform](https://github.com/abdihakim-said/uk-banking-agent-platform) | Reference multi-agent assistant with synthetic data: PII redacted before the LLM, MCP tool servers bound to the signed-in customer, writes only after the customer confirms. | LangGraph · MCP · Helm · Prometheus |
+| [llm-pilot-to-production](https://github.com/abdihakim-said/llm-pilot-to-production) | Reference build: a GenAI pilot on private GKE in London, released as canaries that only promote when the evaluation suite passes. | GKE · vLLM · Argo Rollouts · MLflow |
+| [robot-shop-azure-platform](https://github.com/abdihakim-said/robot-shop-azure-platform) | GitOps and DevSecOps platform around Instana's Robot Shop on AKS. Public rebuild of platform work I did at Luul Solutions. | AKS · Terraform · Argo CD · Trivy · Key Vault CSI |
+| [jenkins-enterprise-platform](https://github.com/abdihakim-said/jenkins-enterprise-platform) | Rebuildable Jenkins on AWS: Packer golden AMI, disposable controller with state on EFS, plan → approval → apply. Public rebuild of platform work I did at Luul Solutions. | Packer · Terraform · EFS · tfsec |
 
-**[jenkins-enterprise-platform](https://github.com/abdihakim-said/jenkins-enterprise-platform)**
-Jenkins on AWS with a Packer golden AMI factory. Public rebuild of platform work I did at Luul Solutions. Terraform, an EFS-backed controller you can throw away and rebuild, and security-gated pipelines.
+Each repo has an architecture diagram, design decisions (ADRs), a security model, failure modes and honest limitations.
 
-**[trunk-based-cicd-reference](https://github.com/abdihakim-said/trunk-based-cicd-reference)**
-Trunk-based development with continuous delivery on GitHub Actions. Protected trunk, feature flags, and images promoted from dev to staging to prod with an approval gate.
+<details>
+<summary>More builds</summary>
 
-## AI infrastructure builds
+- [trunk-based-cicd-reference](https://github.com/abdihakim-said/trunk-based-cicd-reference): protected trunk, feature flags, one SHA-tagged image promoted dev → staging → prod behind an approval gate. Reference build.
+- [cloudmart-enterprise-iam-automation](https://github.com/abdihakim-said/cloudmart-enterprise-iam-automation): Amazon Bedrock drafts least-privilege IAM policies; permission boundaries cap what any policy can grant. Prototype, published in anonymised form.
+- [healthhub-enterprise-platform](https://github.com/abdihakim-said/healthhub-enterprise-platform): serverless multi-cloud AI on AWS Lambda with Cognito and Terraform. Lab with sample data only.
 
-**[llm-pilot-to-production](https://github.com/abdihakim-said/llm-pilot-to-production)**
-Reference build: taking a GenAI pilot to production on GKE with vLLM, Argo CD, and canary releases that only promote when the evaluation suite passes.
+</details>
 
-**[uk-banking-agent-platform](https://github.com/abdihakim-said/uk-banking-agent-platform)**
-Reference multi-agent assistant for UK retail banking, with synthetic data. PII is redacted before the LLM sees it, and the customer confirms an action before it runs.
-
-**[cloudmart-enterprise-iam-automation](https://github.com/abdihakim-said/cloudmart-enterprise-iam-automation)**
-Lab build in my own AWS account. Amazon Bedrock drafts least-privilege IAM policies from plain-English requests, and permission boundaries cap what any policy can grant.
-
-**[healthhub-enterprise-platform](https://github.com/abdihakim-said/healthhub-enterprise-platform)**
-Lab build in my own AWS account. Serverless functions calling Azure AI Speech, OpenAI and Google Vision, with Cognito on the API and Terraform for the infrastructure.
-
-## Tools I use
+## Tools
 
 Kubernetes (EKS, AKS, GKE) · AWS · Azure · Google Cloud · Terraform · Argo CD · Helm · GitHub Actions · Jenkins · Packer · Docker · Prometheus · Grafana · OpenTelemetry · Trivy · Python · Bash · Linux
 
-## Work
+## Work with me
 
-I'm open to permanent and contract roles as a Platform Engineer, SRE, DevOps or Cloud Engineer. London, UK remote, Austria and Romania all work for me.
-
-British citizen. Right to work in the UK, Austria and Romania, no sponsorship needed. SC eligible.
-
-Certified Kubernetes Administrator (CKA) and AWS Certified Solutions Architect - Associate.
-
-Some teams are trying to get cloud or AI spend under control. For them, I also take on fixed-price Cloud and AI FinOps audits and guardrails sprints through HumanLayer AI Ltd.
-
-[Portfolio](https://abdihakim-said.github.io) · [LinkedIn](https://www.linkedin.com/in/said-devops/)
+- **Roles:** open to permanent or contract roles. London, UK remote, Austria and Romania all work.
+- **Right to work:** British citizen; right to work in the UK, Austria and Romania, no sponsorship needed. SC eligible.
+- **Certifications:** Certified Kubernetes Administrator (CKA); AWS Certified Solutions Architect – Associate.
+- **Consultancy:** fixed-price cloud cost and AI guardrails reviews through [HumanLayer AI Ltd](https://humanlayer.uk).

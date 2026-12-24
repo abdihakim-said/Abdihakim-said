@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Abdihakim Said, Senior Platform, SRE and Cloud FinOps Engineer">
-  <title>Abdihakim Said, Senior Platform, SRE and Cloud FinOps Engineer</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Abdihakim Said, Platform and SRE Engineer building cost-safe, human-approved AI infrastructure">
+  <title>Abdihakim Said, Platform and SRE Engineer building cost-safe, human-approved AI infrastructure</title>
   <style>
     .driftA { animation: driftA 16s ease-in-out infinite alternate; }
     .driftB { animation: driftB 20s ease-in-out infinite alternate; }
@@ -161,10 +161,10 @@
     <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
       <g>
         <line x1="64" y1="62" x2="98" y2="62" stroke="#67E8F9" stroke-width="1.6"/>
-        <text x="108" y="67" font-size="13" font-weight="600" letter-spacing="3.2" fill="#9BE7FF">PLATFORM ENGINEERING  ·  SRE  ·  FINOPS</text>
+        <text x="108" y="67" font-size="13" font-weight="600" letter-spacing="3.2" fill="#9BE7FF">PLATFORM ENGINEERING  ·  SRE  ·  AI INFRASTRUCTURE</text>
       </g>
       <text x="62" y="118" font-size="42" font-weight="700" fill="#FFFFFF">Abdihakim Said</text>
-      <text x="64" y="156" font-size="23" font-weight="500" fill="#D6ECFA">Senior Platform, SRE <tspan fill="url(#amp)" font-weight="600">&amp;</tspan> Cloud FinOps Engineer</text>
+      <text x="64" y="156" font-size="23" font-weight="500" fill="#D6ECFA">Platform <tspan fill="url(#amp)" font-weight="600">&amp;</tspan> SRE Engineer <tspan fill="#A9C8E6" font-weight="400" font-size="17">·  cost-safe, human-approved AI infrastructure</tspan></text>
       <text x="64" y="186" font-size="15.5" fill="#A9C8E6">Kubernetes (CKA)  ·  AWS  ·  Azure  ·  Terraform  ·  London</text>
       <g font-size="14" font-weight="600" fill="#F2FBFF">
         <g>
